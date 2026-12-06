@@ -11,7 +11,7 @@ export async function GET() {
 User-agent: *
 Allow: /
 
-# Disallow private/admin areas
+# Disallow private/admin areas only
 Disallow: /admin/
 Disallow: /api/
 Disallow: /konto/
@@ -20,6 +20,11 @@ Disallow: /wunschliste
 Disallow: /anmelden
 Disallow: /kasse
 Disallow: /kasse/
+
+# Allow product and category pages explicitly
+Allow: /produkt/
+Allow: /kategorie/
+Allow: /produkte
 
 # Sitemap
 Sitemap: ${baseUrl}/sitemap.xml

@@ -33,6 +33,8 @@ const MIGRATION_STATEMENTS = [
     price_verified INTEGER DEFAULT 0,
     gtin TEXT,
     mpn TEXT,
+    google_product_category TEXT,
+    product_type TEXT,
     availability TEXT DEFAULT 'in_stock' CHECK (availability IN ('in_stock', 'out_of_stock', 'preorder', 'limited')),
     condition TEXT DEFAULT 'new' CHECK (condition IN ('new', 'refurbished', 'used')),
     stock_quantity INTEGER DEFAULT 0,
@@ -174,14 +176,15 @@ async function seedProducts() {
     const stmt = `
       INSERT INTO products (
         id, title, brand, category, category_label, price, compare_at_price, price_verified,
-        gtin, mpn, availability, condition, stock_quantity, image, additional_images,
+        gtin, mpn, google_product_category, product_type,
+        availability, condition, stock_quantity, image, additional_images,
         color, size, gender, age_group,
         motor_torque, battery_capacity,
         specs_frame, specs_brakes, specs_range, specs_weight,
         details, badge_promo, discount, savings, is_new, is_draft,
         rating, reviews_count, reviews_verified, description,
         created_at, updated_at
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     `;
 
     const values = [
@@ -195,6 +198,8 @@ async function seedProducts() {
       product.oldPrice && (product as any).price_verified ? 1 : 0,
       (product as any).gtin || null,
       (product as any).mpn || null,
+      (product as any).googleProductCategory || null,
+      (product as any).productType || null,
       (product as any).availability || "in_stock",
       (product as any).condition || "new",
       (product as any).stockQuantity || 10,

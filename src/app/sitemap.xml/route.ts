@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { companyConfig } from "@/config/company";
+import { productsData } from "@/data/products";
 
 const c = companyConfig;
 const baseUrl = c.siteUrl.replace(/\/$/, "");
@@ -15,10 +16,6 @@ export async function GET() {
     "/kategorie/zubehoer",
     "/kategorie/bekleidung",
     "/kategorie/kinder",
-    "/warenkorb",
-    "/wunschliste",
-    "/anmelden",
-    "/konto",
     "/ueber-uns",
     "/kontakt",
     "/legal/impressum",
@@ -28,9 +25,12 @@ export async function GET() {
     "/legal/versand-retouren",
   ];
 
-  // Add product URLs from data (in production, fetch from DB)
-  // For now, we'll include the static pages. Dynamic products would be fetched from DB.
-  const allUrls = staticPages;
+  // Add product URLs from data (public products only)
+  const productUrls = productsData
+    .filter((p) => !p.isDraft)
+    .map((product) => `/produkt/${product.id}`);
+
+  const allUrls = [...staticPages, ...productUrls];
 
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
@@ -39,8 +39,10 @@ export async function GET() {
     .map((path) => {
       const url = `${baseUrl}${path}`;
       const lastmod = new Date().toISOString().split("T")[0];
-      const changefreq = path === "" ? "daily" : path.startsWith("/kategorie") ? "weekly" : "monthly";
-      const priority = path === "" ? "1.0" : path.startsWith("/kategorie") || path === "/produkte" ? "0.8" : "0.6";
+      const isProduct = path.startsWith("/produkt/");
+      const isCategory = path.startsWith("/kategorie/") && path !== "/kategorie";
+      const changefreq = path === "" ? "daily" : isCategory ? "weekly" : isProduct ? "weekly" : "monthly";
+      const priority = path === "" ? "1.0" : isCategory || path === "/produkte" ? "0.8" : isProduct ? "0.9" : "0.6";
 
       return `
     <url>

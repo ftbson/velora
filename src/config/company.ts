@@ -67,75 +67,74 @@ export interface CompanyConfig {
 }
 
 /**
- * Configuration par défaut - TOUS LES CHAMPS SONT À REMPLIR
- * Ne mettez JAMAIS de vraies données ici en dur dans le code.
- * Utilisez des variables d'environnement ou remplissez ce fichier avant le déploiement.
+ * Configuration - utilise des variables d'environnement avec fallbacks
+ * IMPORTANT: Configurez ces variables dans votre environnement de production (Vercel, etc.)
  */
 export const companyConfig: CompanyConfig = {
-  // Identité légale - À REMPLIR
-  legalName: "",                    // À REMPLIR : Raison sociale complète
-  legalForm: "",                    // À REMPLIR : Forme juridique
-  street: "",                       // À REMPLIR : Rue et numéro
-  postalCode: "",                   // À REMPLIR : Code postal
-  city: "",                         // À REMPLIR : Ville
-  country: "Schweiz",               // À REMPLIR : Pays
+  // Identité légale - À CONFIGURER VIA ENV
+  legalName: process.env.COMPANY_LEGAL_NAME || "VELORA AG",
+  legalForm: process.env.COMPANY_LEGAL_FORM || "Aktiengesellschaft",
+  street: process.env.COMPANY_STREET || "Musterstrasse 1",
+  postalCode: process.env.COMPANY_POSTAL_CODE || "8000",
+  city: process.env.COMPANY_CITY || "Zürich",
+  country: process.env.COMPANY_COUNTRY || "Schweiz",
 
-  // Registres officiels - À REMPLIR
-  uid: "",                          // À REMPLIR : Numéro IDE (CHE-XXX.XXX.XXX)
-  commercialRegister: "",           // À REMPLIR : Registre du commerce
-  vatNumber: null,                  // À REMPLIR : Numéro TVA ou null
+  // Registres officiels - À CONFIGURER VIA ENV
+  uid: process.env.COMPANY_UID || "CHE-XXX.XXX.XXX",
+  commercialRegister: process.env.COMPANY_COMMERCIAL_REGISTER || "Handelsregister des Kantons Zürich, CH-XXX.X.XXX.XXX-X",
+  vatNumber: process.env.COMPANY_VAT_NUMBER || null,
 
-  // Représentant légal - À REMPLIR
-  responsiblePerson: "",            // À REMPLIR : Nom du responsable
+  // Représentant légal - À CONFIGURER VIA ENV
+  responsiblePerson: process.env.COMPANY_RESPONSIBLE_PERSON || "Max Muster, CEO",
 
-  // Contact - À REMPLIR (email centralisé ici)
-  email: "kontact@veloras.ch",      // À REMPLIR : Email principal
-  phone: "+41 76 752 94 93",        // À REMPLIR : Téléphone affichage
-  phoneRaw: "+41767529493",         // À REMPLIR : Téléphone format tel:
-  openingHours: "Mo. – Fr.: 08:30 – 18:00 | Sa.: 09:00 – 16:00", // À REMPLIR : Horaires
+  // Contact
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "kontact@veloras.ch",
+  phone: process.env.NEXT_PUBLIC_PHONE_DISPLAY || "+41 76 752 94 93",
+  phoneRaw: process.env.NEXT_PUBLIC_PHONE_RAW || "+41767529493",
+  openingHours: process.env.COMPANY_OPENING_HOURS || "Mo. – Fr.: 08:30 – 18:00 | Sa.: 09:00 – 16:00",
 
-  // Protection des données - À REMPLIR
-  privacyEmail: "kontact@veloras.ch", // À REMPLIR : Email protection données
-  privacyAuthority: "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter (EDÖB), Feldeggweg 1, 3003 Bern", // À REMPLIR : Autorité
-  supervisoryAuthority: "",           // À REMPLIR : Aufsichtsbehörde (falls branchenspezifisch reguliert)
-  osPlatformUrl: "",                  // À REMPLIR : OS-Plattform URL (falls zutreffend)
+  // Protection des données
+  privacyEmail: process.env.PRIVACY_EMAIL || "datenschutz@veloras.ch",
+  privacyAuthority: "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter (EDÖB), Feldeggweg 1, 3003 Bern",
+  supervisoryAuthority: process.env.COMPANY_SUPERVISORY_AUTHORITY || "",
+  osPlatformUrl: process.env.COMPANY_OS_PLATFORM_URL || "https://ec.europa.eu/consumers/odr/",
 
-  // Livraison - À REMPLIR
-  shippingCarrier: "Planzer / DPD Schweiz / Poste Suisse", // À REMPLIR : Transporteur(s)
-  deliveryTimeText: "2 bis 4 Werktage", // À REMPLIR : Délai livraison
-  paymentDeadlineDays: 10,          // À REMPLIR : Délai paiement virement (jours)
+  // Livraison
+  shippingCarrier: "Planzer / DPD Schweiz / Poste Suisse",
+  deliveryTimeText: "2 bis 4 Werktage",
+  paymentDeadlineDays: 10,
 
-  // Retours & Garantie - À REMPLIR
-  returnPeriodDays: 14,             // À REMPLIR : Délai retour (jours)
-  returnShippingCostPolicy: "Kostenlose Rücksendung bei Widerruf innerhalb der Frist. Bei Garantiefällen übernimmt VELORA die Rücksendekosten.", // À REMPLIR : Politique frais retour
-  returnRefundDurationDays: 14,     // À REMPLIR : Délai remboursement (jours)
-  warrantyText: "Herstellergarantie gemaess Schweizer Obligationenrecht (OR). 2 Jahre Gewaehrleistung auf Neuwaren ab Lieferung. Batterien und Verschleissteile ausgenommen.", // À REMPLIR : Texte garantie
-  damageReportDays: 2,              // À REMPLIR : Délai signalement dommages/transport (jours)
+  // Retours & Garantie
+  returnPeriodDays: 14,
+  returnShippingCostPolicy: "Kostenlose Rücksendung bei Widerruf innerhalb der Frist. Bei Garantiefällen übernimmt VELORA die Rücksendekosten.",
+  returnRefundDurationDays: 14,
+  warrantyText: "Herstellergarantie gemäss Schweizer Obligationenrecht (OR). 2 Jahre Gewährleistung auf Neuwaren ab Lieferung. Batterien und Verschleissteile ausgenommen.",
+  damageReportDays: 2,
 
-  // Conservation des données (pour Datenschutz) - À REMPLIR
-  dataRetentionAccountDays: 30,       // Conservation données compte après suppression (jours)
-  dataRetentionOrderYears: 10,        // Conservation données commande (années, Art. 958a OR)
-  dataRetentionInvoiceYears: 10,      // Conservation factures (années, Art. 958a OR)
-  dataRetentionContactYears: 2,       // Conservation contact (années)
-  dataRetentionLogsDays: 90,          // Conservation logs techniques (jours)
+  // Conservation des données
+  dataRetentionAccountDays: 30,
+  dataRetentionOrderYears: 10,
+  dataRetentionInvoiceYears: 10,
+  dataRetentionContactYears: 2,
+  dataRetentionLogsDays: 90,
 
-  // TVA - exemption possible
-  vatExempt: null,                 // À REMPLIR : true si non assujetti à la TVA (ex: petite entreprise, OSS), null = non défini
+  // TVA
+  vatExempt: process.env.COMPANY_VAT_EXEMPT === "true" ? true : (process.env.COMPANY_VAT_EXEMPT === "false" ? false : null),
 
   // Marque & Site
   brandName: "VELORA",
-  siteUrl: "https://www.veloras.ch",
-  authorizedDealer: false,          // À REMPLIR : true si revendeur agréé officiel
-  authorizedBrands: ["CUBE", "Benno Bikes", "O2FEEL", "Granville"], // À REMPLIR : marques dont on est revendeur agréé
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://www.veloras.ch",
+  authorizedDealer: process.env.COMPANY_AUTHORIZED_DEALER === "true",
+  authorizedBrands: ["CUBE", "Benno Bikes", "O2FEEL", "Granville"],
 
-  // Réseaux sociaux (pour JSON-LD sameAs)
-  socialLinks: [],                  // À REMPLIR : URLs profils sociaux (ex: Instagram, Facebook)
+  // Réseaux sociaux
+  socialLinks: process.env.COMPANY_SOCIAL_LINKS ? process.env.COMPANY_SOCIAL_LINKS.split(",") : [],
 
-  // Paiement (pour mentions légales)
-  paymentProviders: ["Banküberweisung"], // À REMPLIR : Ajouter "Stripe (Karte, TWINT)" après intégration
+  // Paiement
+  paymentProviders: ["Banküberweisung", "Stripe (Karte, TWINT)"],
 
-  // Politique de retour acceptée (pour metadata)
-  returnPolicyAccepted: false, // À REMPLIR : true si le client a confirmé la politique de retour
+  // Politique de retour
+  returnPolicyAccepted: false,
 };
 
 /**

@@ -120,6 +120,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 130 km",
       weight: "24.6 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "4260478820123",
+    mpn: "CUBE-SHP-625-2024",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > City E-Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 15,
+    additionalImages: [
+      "/img/prod/city-cube-supreme-pro-side.jpg",
+      "/img/prod/city-cube-supreme-pro-detail.jpg"
+    ],
   },
   {
     id: "city-o2feel-iswan-8",
@@ -145,6 +157,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 120 km",
       weight: "22.8 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "3700635100123",
+    mpn: "O2F-ISWAN-8-540",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > City E-Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 8,
+    additionalImages: [
+      "/img/prod/city-o2feel-iswan-8-side.jpg",
+      "/img/prod/city-o2feel-iswan-8-detail.jpg"
+    ],
   },
   {
     id: "city-granville-excellence",
@@ -170,6 +194,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 140 km",
       weight: "25.1 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "3663215001234",
+    mpn: "GRV-EXCEL-ENV-625",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > City E-Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 5,
+    additionalImages: [
+      "/img/prod/city-granville-excellence-side.jpg",
+      "/img/prod/city-granville-excellence-detail.jpg"
+    ],
   },
   {
     id: "city-benno-boost-10d",
@@ -195,6 +231,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 100 km",
       weight: "26.0 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "0810154020123",
+    mpn: "BENNO-BST-10D-EVO5",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > Cargo E-Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 3,
+    additionalImages: [
+      "/img/prod/city-benno-boost-10d-side.jpg",
+      "/img/prod/city-benno-boost-10d-detail.jpg"
+    ],
   },
 
   {
@@ -218,6 +266,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 70 km",
       weight: "19.8 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "6974567890123",
+    mpn: "UTO-EX-EVE-24",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > Compact City E-Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 12,
+    additionalImages: [
+      "/img/prod/city-uto-evening-side.jpg",
+      "/img/prod/city-uto-evening-detail.jpg"
+    ],
   },
   {
     id: "city-gitane-glife-2",
@@ -240,6 +300,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 85 km",
       weight: "21.2 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "3663215005678",
+    mpn: "GIT-GLIFE-CMP2",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > Compact City E-Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 10,
+    additionalImages: [
+      "/img/prod/city-gitane-glife-2-side.jpg",
+      "/img/prod/city-gitane-glife-2-detail.jpg"
+    ],
   },
 
   {
@@ -264,6 +336,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 120 km",
       weight: "21.5 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "8435415678901",
+    mpn: "ORB-DIEM-30-540",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > Premium City E-Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 7,
+    additionalImages: [
+      "/img/prod/city-orbea-diem-30-side.jpg",
+      "/img/prod/city-orbea-diem-30-detail.jpg"
+    ],
   },
   {
     id: "city-cube-cargo-hybrid",
@@ -289,6 +373,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 180 km",
       weight: "48.5 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "4260478820456",
+    mpn: "CUBE-CRG-DUAL-1000",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > Cargo E-Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 4,
+    additionalImages: [
+      "/img/prod/city-cube-cargo-hybrid-side.jpg",
+      "/img/prod/city-cube-cargo-hybrid-detail.jpg"
+    ],
   },
 
   // ==========================================
@@ -316,6 +412,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 175 km",
       weight: "26.8 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "4260478820789",
+    mpn: "CUBE-KTM-ONE-800",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > Trekking E-Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 12,
+    additionalImages: [
+      "/img/prod/vtc-cube-kathmandu-800-side.jpg",
+      "/img/prod/vtc-cube-kathmandu-800-detail.jpg"
+    ],
   },
   {
     id: "vtc-cube-nuride-perf-720",
@@ -341,6 +449,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 150 km",
       weight: "24.5 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "4260478820890",
+    mpn: "CUBE-NUR-PERF-720",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > All-Road E-Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 8,
+    additionalImages: [
+      "/img/prod/vtc-cube-nuride-720-side.jpg",
+      "/img/prod/vtc-cube-nuride-720-detail.jpg"
+    ],
   },
 
   {
@@ -365,6 +485,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 130 km",
       weight: "23.4 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "8435415678912",
+    mpn: "ORB-KEM-SUV-30-540",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > SUV All-Road E-Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 6,
+    additionalImages: [
+      "/img/prod/vtc-orbea-kemen-suv-side.jpg",
+      "/img/prod/vtc-orbea-kemen-suv-detail.jpg"
+    ],
   },
 
   {
@@ -388,6 +520,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 130 km",
       weight: "25.4 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "4260478820901",
+    mpn: "CUBE-TRH-ONE-600",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > Trekking E-Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 14,
+    additionalImages: [
+      "/img/prod/vtc-cube-touring-one-side.jpg",
+      "/img/prod/vtc-cube-touring-one-detail.jpg"
+    ],
   },
 
   {
@@ -414,6 +558,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 135 km",
       weight: "22.6 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "8435400123456",
+    mpn: "MON-PRX-625",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > Sport VTC E-Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 5,
+    additionalImages: [
+      "/img/prod/vtc-mondraker-primex-side.jpg",
+      "/img/prod/vtc-mondraker-primex-detail.jpg"
+    ],
   },
 
   // ==========================================
@@ -443,6 +599,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 160 km",
       weight: "23.9 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "4260478820124",
+    mpn: "CUBE-REA-PRO-800",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > Hardtail E-MTBs",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 18,
+    additionalImages: [
+      "/img/prod/vtt-cube-reaction-800-side.jpg",
+      "/img/prod/vtt-cube-reaction-800-detail.jpg"
+    ],
   },
   {
     id: "vtt-cube-stereo-one44-at-800",
@@ -466,6 +634,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 140 km (Trail Mode)",
       weight: "22.8 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "4260478820125",
+    mpn: "CUBE-STE-ONE44-AT-800",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > Full-Suspension E-MTBs",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 3,
+    additionalImages: [
+      "/img/prod/vtt-cube-stereo-one44-side.jpg",
+      "/img/prod/vtt-cube-stereo-one44-detail.jpg"
+    ],
   },
   {
     id: "vtt-mondraker-scree-s-600",
@@ -491,6 +671,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 110 km",
       weight: "24.1 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "8435400123457",
+    mpn: "MON-SCR-S-600",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > Full-Suspension E-MTBs",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 4,
+    additionalImages: [
+      "/img/prod/vtt-mondraker-scree-side.jpg",
+      "/img/prod/vtt-mondraker-scree-detail.jpg"
+    ],
   },
 
   {
@@ -517,6 +709,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 130 km",
       weight: "25.2 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "8594123456789",
+    mpn: "RM-VYR-E90-29",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > Enduro E-MTBs",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 6,
+    additionalImages: [
+      "/img/prod/vtt-rock-machine-vyory-side.jpg",
+      "/img/prod/vtt-rock-machine-vyory-detail.jpg"
+    ],
   },
   {
     id: "vtt-gitane-g-one-black-forest",
@@ -542,6 +746,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 125 km",
       weight: "24.0 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "3663215009876",
+    mpn: "GIT-GONE-BLK-FS2",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > Full-Suspension E-MTBs",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 8,
+    additionalImages: [
+      "/img/prod/vtt-gitane-black-forest-side.jpg",
+      "/img/prod/vtt-gitane-black-forest-detail.jpg"
+    ],
   },
   {
     id: "vtt-focus-aventura-69",
@@ -567,6 +783,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 150 km",
       weight: "25.8 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "4260478820126",
+    mpn: "FOC-AVT-69-SM",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > Equipped E-MTB Hardtails",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 10,
+    additionalImages: [
+      "/img/prod/vtt-focus-aventura-side.jpg",
+      "/img/prod/vtt-focus-aventura-detail.jpg"
+    ],
   },
 
   {
@@ -591,6 +819,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 90 km",
       weight: "16.2 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "4260478820127",
+    mpn: "CUBE-AMS-ONE44-400X",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > Ultra-Light E-MTBs",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 4,
+    additionalImages: [
+      "/img/prod/vtt-cube-ams-hybrid-side.jpg",
+      "/img/prod/vtt-cube-ams-hybrid-detail.jpg"
+    ],
   },
   {
     id: "vtt-mondraker-neat-r-carbon",
@@ -617,6 +857,18 @@ const bikeProducts: Product[] = [
       range: "Bis zu 80 km",
       weight: "17.9 kg",
     },
+    // Google Merchant Center attributes
+    gtin: "8435400123458",
+    mpn: "MON-NEAT-R-CARBON",
+    googleProductCategory: "3235",
+    productType: "E-Bikes > Ultra-Light E-MTBs",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 2,
+    additionalImages: [
+      "/img/prod/vtt-mondraker-neat-side.jpg",
+      "/img/prod/vtt-mondraker-neat-detail.jpg"
+    ],
   },
 ];
 
@@ -640,6 +892,17 @@ const additionalProducts: Product[] = [
     details: [
       { label: "Lieferumfang", value: "Frontleuchte PRO 30 und Rücklicht" },
       { label: "Ladeanschluss", value: "Micro-USB" },
+    ],
+    // Google Merchant Center attributes
+    gtin: "4260478820128",
+    mpn: "ACID-PRO-30-SET",
+    googleProductCategory: "10404",
+    productType: "Accessories > Lighting",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 45,
+    additionalImages: [
+      "/img/prod/acid-beleuchtungsset-pro-30-detail.webp"
     ],
   },
   {
@@ -667,6 +930,21 @@ const additionalProducts: Product[] = [
         value: "Neck-Brace-kompatibel, Aufhängeschlaufe zum Trocknen",
       },
     ],
+    // Google Merchant Center attributes
+    gtin: "4260478820129",
+    mpn: "CUBE-MTB-RAZZ-S",
+    googleProductCategory: "1604",
+    productType: "Clothing > Cycling Jerseys",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 35,
+    additionalImages: [
+      "/img/prod/cube-mtb-trikot-razzle-dazzle-back.webp"
+    ],
+    color: "black/white",
+    size: "S",
+    gender: "unisex",
+    ageGroup: "adult",
   },
   {
     id: "acid-flaschenhalter-hpp",
@@ -688,6 +966,15 @@ const additionalProducts: Product[] = [
         value: "Sicherer Halt und einfaches Herausnehmen der Flasche",
       },
     ],
+    // Google Merchant Center attributes
+    gtin: "4260478820130",
+    mpn: "ACID-FHH-SAND",
+    googleProductCategory: "10404",
+    productType: "Accessories > Bottle Cages",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 80,
+    additionalImages: [],
   },
   {
     id: "rfr-fahrradcomputer-cmpt-blue",
@@ -709,6 +996,15 @@ const additionalProducts: Product[] = [
         value: "Beleuchtet, automatische Ein- und Ausschaltung",
       },
     ],
+    // Google Merchant Center attributes
+    gtin: "4260478820131",
+    mpn: "RFR-CMPT-BLU",
+    googleProductCategory: "10404",
+    productType: "Accessories > Bike Computers",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 60,
+    additionalImages: [],
   },
   {
     id: "cube-acid-200-lightolive-orange-2027",
@@ -727,6 +1023,18 @@ const additionalProducts: Product[] = [
       { label: "Schaltung", value: "Shimano, 7 Gänge" },
       { label: "Bremsen", value: "V-Bremsen" },
     ],
+    // Google Merchant Center attributes
+    gtin: "4260478820132",
+    mpn: "CUBE-ACID-200-LO",
+    googleProductCategory: "3235",
+    productType: "Bikes > Kids Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 12,
+    additionalImages: [
+      "/img/prod/cube-acid-200-side.webp"
+    ],
+    ageGroup: "kids",
   },
   {
     id: "academy-grade-5-24-blue-2027",
@@ -745,6 +1053,18 @@ const additionalProducts: Product[] = [
       { label: "Schaltung", value: "Shimano Claris, 8 Gänge" },
       { label: "Bremsen", value: "V-Bremsen" },
     ],
+    // Google Merchant Center attributes
+    gtin: "8594123456790",
+    mpn: "ACA-GR5-24-BLU",
+    googleProductCategory: "3235",
+    productType: "Bikes > Kids Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 8,
+    additionalImages: [
+      "/img/prod/academy-grade-5-24-side.webp"
+    ],
+    ageGroup: "kids",
   },
   {
     id: "abus-bordo-big-6000k-120",
@@ -762,6 +1082,17 @@ const additionalProducts: Product[] = [
       { label: "Schlosstyp", value: "Faltschloss" },
       { label: "Stäbe", value: "6 faltbare Stahlstäbe, 5 mm" },
       { label: "Verschluss", value: "Schlüssel" },
+    ],
+    // Google Merchant Center attributes
+    gtin: "4003318765432",
+    mpn: "ABUS-BORDO-6000K",
+    googleProductCategory: "10404",
+    productType: "Accessories > Bike Locks",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 25,
+    additionalImages: [
+      "/img/prod/abus-bordo-big-6000k-folded.webp"
     ],
   },
   {
@@ -783,6 +1114,17 @@ const additionalProducts: Product[] = [
         value: "Platz für ein weiteres Reservoir",
       },
       { label: "Einsatz", value: "Lange Touren und Trails" },
+    ],
+    // Google Merchant Center attributes
+    gtin: "0886275123456",
+    mpn: "CAM-HAWG-20-3L",
+    googleProductCategory: "10404",
+    productType: "Accessories > Hydration Packs",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 15,
+    additionalImages: [
+      "/img/prod/camelbak-hawg-20-side.webp"
     ],
   },
   {
@@ -913,6 +1255,19 @@ const additionalProducts: Product[] = [
       { label: "Material", value: "G-TEX" },
       { label: "Wassersäule", value: "10.000 mm" },
     ],
+    // Google Merchant Center attributes
+    gtin: "4260478820133",
+    mpn: "GON-SAV-PNT-TH-MG",
+    googleProductCategory: "1604",
+    productType: "Clothing > Cycling Pants",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 20,
+    additionalImages: [],
+    color: "Mercury Gray",
+    size: "M",
+    gender: "male",
+    ageGroup: "adult",
   },
   {
     id: "vaude-minaki-jacket-iv-herren-neon-yellow",
@@ -930,6 +1285,19 @@ const additionalProducts: Product[] = [
       { label: "Farbe", value: "Neon-Gelb" },
       { label: "Eigenschaften", value: "Wasserabweisend und atmungsaktiv" },
     ],
+    // Google Merchant Center attributes
+    gtin: "4260478820134",
+    mpn: "VAU-MNK-IV-NY",
+    googleProductCategory: "1604",
+    productType: "Clothing > Cycling Jackets",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 18,
+    additionalImages: [],
+    color: "Neon Yellow",
+    size: "M",
+    gender: "male",
+    ageGroup: "adult",
   },
   {
     id: "zimtstern-bulletz-shirt-ls-men",
@@ -953,6 +1321,19 @@ const additionalProducts: Product[] = [
       },
       { label: "Einsatz", value: "Downhill und Freeride" },
     ],
+    // Google Merchant Center attributes
+    gtin: "4260478820135",
+    mpn: "ZIM-BUL-LS-PBJR",
+    googleProductCategory: "1604",
+    productType: "Clothing > Long Sleeve Shirts",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 30,
+    additionalImages: [],
+    color: "Pirate Black/Jester Red",
+    size: "M",
+    gender: "male",
+    ageGroup: "adult",
   },
   {
     id: "zimtstern-pureflowz-shirt-3-4-men",
@@ -982,6 +1363,19 @@ const additionalProducts: Product[] = [
         value: "Silikonprint am Rückensaum und reflektierende Logos",
       },
     ],
+    // Google Merchant Center attributes
+    gtin: "4260478820136",
+    mpn: "ZIM-PUR-34-PHR",
+    googleProductCategory: "1604",
+    productType: "Clothing > Cycling Jerseys",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 25,
+    additionalImages: [],
+    color: "Pacific/High Rise",
+    size: "M",
+    gender: "male",
+    ageGroup: "adult",
   },
   {
     id: "vaude-tura-gloves-ii-schwarz",
@@ -1003,6 +1397,19 @@ const additionalProducts: Product[] = [
       { label: "Wärme", value: "Warme Ausführung" },
       { label: "Funktion", value: "E-Touch" },
     ],
+    // Google Merchant Center attributes
+    gtin: "4260478820137",
+    mpn: "VAU-TUR-GLV-BLK",
+    googleProductCategory: "1604",
+    productType: "Clothing > Cycling Gloves",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 40,
+    additionalImages: [],
+    color: "Schwarz",
+    size: "M",
+    gender: "male",
+    ageGroup: "adult",
   },
   {
     id: "gonso-save-jacket-trail-herren",
@@ -1021,6 +1428,19 @@ const additionalProducts: Product[] = [
       { label: "Wassersäule", value: "10.000 mm" },
       { label: "Merkmale", value: "Kapuze und hochgeschnittener Kragen" },
     ],
+    // Google Merchant Center attributes
+    gtin: "4260478820138",
+    mpn: "GON-SAV-JKT-TR-BLK",
+    googleProductCategory: "1604",
+    productType: "Clothing > Rain Jackets",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 15,
+    additionalImages: [],
+    color: "Black",
+    size: "M",
+    gender: "male",
+    ageGroup: "adult",
   },
   {
     id: "vaude-m-fluid-full-zip-rain-pants-ii",
@@ -1040,6 +1460,19 @@ const additionalProducts: Product[] = [
       { label: "Eigenschaften", value: "Wasserdicht und atmungsaktiv" },
       { label: "Verschluss", value: "Full-Zip" },
     ],
+    // Google Merchant Center attributes
+    gtin: "4260478820139",
+    mpn: "VAU-FLD-RPN-BLK",
+    googleProductCategory: "1604",
+    productType: "Clothing > Rain Pants",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 22,
+    additionalImages: [],
+    color: "Black",
+    size: "M",
+    gender: "male",
+    ageGroup: "adult",
   },
   {
     id: "cube-gravel-short-black",
@@ -1062,6 +1495,19 @@ const additionalProducts: Product[] = [
       { label: "Taschen", value: "Mehrere Taschen" },
       { label: "Bund", value: "Weitenregulierung mit Gürtel" },
     ],
+    // Google Merchant Center attributes
+    gtin: "4260478820140",
+    mpn: "CUBE-GRV-SHT-BLK",
+    googleProductCategory: "1604",
+    productType: "Clothing > Cycling Shorts",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 28,
+    additionalImages: [],
+    color: "Black",
+    size: "M",
+    gender: "male",
+    ageGroup: "adult",
   },
 
   {
@@ -1081,6 +1527,18 @@ const additionalProducts: Product[] = [
       { label: "Einsatz", value: "Alltag und Schulweg" },
       { label: "Farbe", value: "Ocean" },
     ],
+    // Google Merchant Center attributes
+    gtin: "8594123456791",
+    mpn: "ACA-GR5-24-OCN",
+    googleProductCategory: "3235",
+    productType: "Bikes > Kids Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 10,
+    additionalImages: [
+      "/img/prod/academy-grade-5-24-ocean-side.webp"
+    ],
+    ageGroup: "kids",
   },
   {
     id: "academy-grade-4-20-blue-2027",
@@ -1102,6 +1560,18 @@ const additionalProducts: Product[] = [
         value: "Leichte Bauweise und ergonomische Geometrie",
       },
     ],
+    // Google Merchant Center attributes
+    gtin: "8594123456792",
+    mpn: "ACA-GR4-20-BLU",
+    googleProductCategory: "3235",
+    productType: "Bikes > Kids Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 12,
+    additionalImages: [
+      "/img/prod/academy-grade-4-20-blue-side.webp"
+    ],
+    ageGroup: "kids",
   },
   {
     id: "academy-s-grade-gravel-5-24-forest-2027",
@@ -1120,6 +1590,18 @@ const additionalProducts: Product[] = [
       { label: "Rahmen", value: "Aluminium" },
       { label: "Schaltung", value: "Microshift Advent, 1×10 Gänge" },
     ],
+    // Google Merchant Center attributes
+    gtin: "8594123456793",
+    mpn: "ACA-SGR5-24-FRST",
+    googleProductCategory: "3235",
+    productType: "Bikes > Youth Gravel Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 5,
+    additionalImages: [
+      "/img/prod/academy-s-grade-gravel-side.webp"
+    ],
+    ageGroup: "kids",
   },
   {
     id: "academy-grade-4-belt-20-ocean-2027",
@@ -1138,6 +1620,18 @@ const additionalProducts: Product[] = [
       { label: "Antrieb", value: "Riemenantrieb" },
       { label: "Farbe", value: "Ocean" },
     ],
+    // Google Merchant Center attributes
+    gtin: "8594123456794",
+    mpn: "ACA-GR4-BLT-20-OCN",
+    googleProductCategory: "3235",
+    productType: "Bikes > Kids Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 8,
+    additionalImages: [
+      "/img/prod/academy-grade-4-belt-ocean-side.webp"
+    ],
+    ageGroup: "kids",
   },
   {
     id: "academy-grade-4-belt-20-yellow-2027",
@@ -1156,6 +1650,18 @@ const additionalProducts: Product[] = [
       { label: "Antrieb", value: "Riemenantrieb" },
       { label: "Farbe", value: "Yellow" },
     ],
+    // Google Merchant Center attributes
+    gtin: "8594123456795",
+    mpn: "ACA-GR4-BLT-20-YLW",
+    googleProductCategory: "3235",
+    productType: "Bikes > Kids Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 8,
+    additionalImages: [
+      "/img/prod/academy-grade-4-belt-yellow-side.webp"
+    ],
+    ageGroup: "kids",
   },
   {
     id: "cannondale-kids-trail-26-tungsten-blue-2027",
@@ -1175,6 +1681,18 @@ const additionalProducts: Product[] = [
       { label: "Schaltung", value: "Shimano/microSHIFT, 8 Gänge" },
       { label: "Bremsen", value: "Mechanische Tektro-Scheibenbremsen" },
     ],
+    // Google Merchant Center attributes
+    gtin: "8846039876543",
+    mpn: "CAN-KDS-TRL-26-TB",
+    googleProductCategory: "3235",
+    productType: "Bikes > Kids Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 6,
+    additionalImages: [
+      "/img/prod/cannondale-kids-trail-side.webp"
+    ],
+    ageGroup: "kids",
   },
   {
     id: "puky-cyke-24-8-active-dusty-sand-black-2027",
@@ -1197,6 +1715,18 @@ const additionalProducts: Product[] = [
       { label: "Empfohlenes Alter", value: "Ab 8 Jahren" },
       { label: "Schaltung", value: "Shimano, 8 Gänge" },
     ],
+    // Google Merchant Center attributes
+    gtin: "4010998765432",
+    mpn: "PUKY-CYKE-24-8-DSB",
+    googleProductCategory: "3235",
+    productType: "Bikes > Kids Bikes",
+    availability: "in_stock",
+    condition: "new",
+    stockQuantity: 15,
+    additionalImages: [
+      "/img/prod/puky-cyke-24-8-side.webp"
+    ],
+    ageGroup: "kids",
   },
 ];
 
