@@ -208,7 +208,7 @@ async function seedProducts() {
       (product as any).color || null,
       (product as any).size || null,
       (product as any).gender || null,
-      (product as any).age_group || null,
+      (product as any).ageGroup || null,
       product.motorTorque || null,
       product.batteryCapacity || null,
       specs.frame || null,
