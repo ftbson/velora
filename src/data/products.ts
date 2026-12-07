@@ -128,10 +128,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 15,
-    additionalImages: [
-      "/img/prod/city-cube-supreme-pro-side.jpg",
-      "/img/prod/city-cube-supreme-pro-detail.jpg"
-    ],
+    additionalImages: [],
   },
   {
     id: "city-o2feel-iswan-8",
@@ -165,10 +162,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 8,
-    additionalImages: [
-      "/img/prod/city-o2feel-iswan-8-side.jpg",
-      "/img/prod/city-o2feel-iswan-8-detail.jpg"
-    ],
+    additionalImages: [],
   },
   {
     id: "city-granville-excellence",
@@ -202,10 +196,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 5,
-    additionalImages: [
-      "/img/prod/city-granville-excellence-side.jpg",
-      "/img/prod/city-granville-excellence-detail.jpg"
-    ],
+    additionalImages: [],
   },
   {
     id: "city-benno-boost-10d",
@@ -239,10 +230,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 3,
-    additionalImages: [
-      "/img/prod/city-benno-boost-10d-side.jpg",
-      "/img/prod/city-benno-boost-10d-detail.jpg"
-    ],
+    additionalImages: [],
   },
 
   {
@@ -256,7 +244,7 @@ const bikeProducts: Product[] = [
     reviewsCount: 7,
     motorTorque: "40 Nm",
     batteryCapacity: "378 Wh",
-    image: "/img/prod/city-uto-evening.jpg",
+    image: "/img/prod/velo-electrique-compact-uto-ex-eovolt-evening-origins.jpg",
     badgePromo: false,
     description:
       "Kompaktes 24-Zoll City-E-Bike für agile Wendigkeit im dichten Stadtverkehr und einfache Lagerung.",
@@ -274,10 +262,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 12,
-    additionalImages: [
-      "/img/prod/city-uto-evening-side.jpg",
-      "/img/prod/city-uto-evening-detail.jpg"
-    ],
+    additionalImages: [],
   },
   {
     id: "city-gitane-glife-2",
@@ -308,10 +293,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 10,
-    additionalImages: [
-      "/img/prod/city-gitane-glife-2-side.jpg",
-      "/img/prod/city-gitane-glife-2-detail.jpg"
-    ],
+    additionalImages: [],
   },
 
   {
@@ -344,10 +326,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 7,
-    additionalImages: [
-      "/img/prod/city-orbea-diem-30-side.jpg",
-      "/img/prod/city-orbea-diem-30-detail.jpg"
-    ],
+    additionalImages: [],
   },
   {
     id: "city-cube-cargo-hybrid",
@@ -381,10 +360,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 4,
-    additionalImages: [
-      "/img/prod/city-cube-cargo-hybrid-side.jpg",
-      "/img/prod/city-cube-cargo-hybrid-detail.jpg"
-    ],
+    additionalImages: [],
   },
 
   // ==========================================
@@ -420,10 +396,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 12,
-    additionalImages: [
-      "/img/prod/vtc-cube-kathmandu-800-side.jpg",
-      "/img/prod/vtc-cube-kathmandu-800-detail.jpg"
-    ],
+    additionalImages: [],
   },
   {
     id: "vtc-cube-nuride-perf-720",
@@ -457,10 +430,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 8,
-    additionalImages: [
-      "/img/prod/vtc-cube-nuride-720-side.jpg",
-      "/img/prod/vtc-cube-nuride-720-detail.jpg"
-    ],
+    additionalImages: [],
   },
 
   {
@@ -493,10 +463,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 6,
-    additionalImages: [
-      "/img/prod/vtc-orbea-kemen-suv-side.jpg",
-      "/img/prod/vtc-orbea-kemen-suv-detail.jpg"
-    ],
+    additionalImages: [],
   },
 
   {
@@ -528,10 +495,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 14,
-    additionalImages: [
-      "/img/prod/vtc-cube-touring-one-side.jpg",
-      "/img/prod/vtc-cube-touring-one-detail.jpg"
-    ],
+    additionalImages: [],
   },
 
   {
@@ -566,10 +530,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 5,
-    additionalImages: [
-      "/img/prod/vtc-mondraker-primex-side.jpg",
-      "/img/prod/vtc-mondraker-primex-detail.jpg"
-    ],
+    additionalImages: [],
   },
 
   // ==========================================
@@ -607,10 +568,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 18,
-    additionalImages: [
-      "/img/prod/vtt-cube-reaction-800-side.jpg",
-      "/img/prod/vtt-cube-reaction-800-detail.jpg"
-    ],
+    additionalImages: [],
   },
   {
     id: "vtt-cube-stereo-one44-at-800",
@@ -642,10 +600,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 3,
-    additionalImages: [
-      "/img/prod/vtt-cube-stereo-one44-side.jpg",
-      "/img/prod/vtt-cube-stereo-one44-detail.jpg"
-    ],
+    additionalImages: [],
   },
   {
     id: "vtt-mondraker-scree-s-600",
@@ -679,10 +634,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 4,
-    additionalImages: [
-      "/img/prod/vtt-mondraker-scree-side.jpg",
-      "/img/prod/vtt-mondraker-scree-detail.jpg"
-    ],
+    additionalImages: [],
   },
 
   {
@@ -717,10 +669,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 6,
-    additionalImages: [
-      "/img/prod/vtt-rock-machine-vyory-side.jpg",
-      "/img/prod/vtt-rock-machine-vyory-detail.jpg"
-    ],
+    additionalImages: [],
   },
   {
     id: "vtt-gitane-g-one-black-forest",
@@ -754,10 +703,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 8,
-    additionalImages: [
-      "/img/prod/vtt-gitane-black-forest-side.jpg",
-      "/img/prod/vtt-gitane-black-forest-detail.jpg"
-    ],
+    additionalImages: [],
   },
   {
     id: "vtt-focus-aventura-69",
@@ -791,10 +737,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 10,
-    additionalImages: [
-      "/img/prod/vtt-focus-aventura-side.jpg",
-      "/img/prod/vtt-focus-aventura-detail.jpg"
-    ],
+    additionalImages: [],
   },
 
   {
@@ -827,10 +770,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 4,
-    additionalImages: [
-      "/img/prod/vtt-cube-ams-hybrid-side.jpg",
-      "/img/prod/vtt-cube-ams-hybrid-detail.jpg"
-    ],
+    additionalImages: [],
   },
   {
     id: "vtt-mondraker-neat-r-carbon",
@@ -865,10 +805,7 @@ const bikeProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 2,
-    additionalImages: [
-      "/img/prod/vtt-mondraker-neat-side.jpg",
-      "/img/prod/vtt-mondraker-neat-detail.jpg"
-    ],
+    additionalImages: [],
   },
 ];
 
@@ -901,9 +838,7 @@ const additionalProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 45,
-    additionalImages: [
-      "/img/prod/acid-beleuchtungsset-pro-30-detail.webp"
-    ],
+    additionalImages: [],
   },
   {
     id: "cube-mtb-trikot-razzle-dazzle",
@@ -938,9 +873,7 @@ const additionalProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 35,
-    additionalImages: [
-      "/img/prod/cube-mtb-trikot-razzle-dazzle-back.webp"
-    ],
+    additionalImages: [],
     color: "black/white",
     size: "S",
     gender: "unisex",
@@ -1031,9 +964,7 @@ const additionalProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 12,
-    additionalImages: [
-      "/img/prod/cube-acid-200-side.webp"
-    ],
+    additionalImages: [],
     ageGroup: "kids",
   },
   {
@@ -1061,9 +992,7 @@ const additionalProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 8,
-    additionalImages: [
-      "/img/prod/academy-grade-5-24-side.webp"
-    ],
+    additionalImages: [],
     ageGroup: "kids",
   },
   {
@@ -1091,9 +1020,7 @@ const additionalProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 25,
-    additionalImages: [
-      "/img/prod/abus-bordo-big-6000k-folded.webp"
-    ],
+    additionalImages: [],
   },
   {
     id: "camelbak-hawg-20-3l-rucksack-asphalt",
@@ -1123,9 +1050,7 @@ const additionalProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 15,
-    additionalImages: [
-      "/img/prod/camelbak-hawg-20-side.webp"
-    ],
+    additionalImages: [],
   },
   {
     id: "sigma-aura-30-frontlicht",
@@ -1593,9 +1518,7 @@ const additionalProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 10,
-    additionalImages: [
-      "/img/prod/academy-grade-5-24-ocean-side.webp"
-    ],
+    additionalImages: [],
     ageGroup: "kids",
   },
   {
@@ -1626,9 +1549,7 @@ const additionalProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 12,
-    additionalImages: [
-      "/img/prod/academy-grade-4-20-blue-side.webp"
-    ],
+    additionalImages: [],
     ageGroup: "kids",
   },
   {
@@ -1656,9 +1577,7 @@ const additionalProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 5,
-    additionalImages: [
-      "/img/prod/academy-s-grade-gravel-side.webp"
-    ],
+    additionalImages: [],
     ageGroup: "kids",
   },
   {
@@ -1686,9 +1605,7 @@ const additionalProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 8,
-    additionalImages: [
-      "/img/prod/academy-grade-4-belt-ocean-side.webp"
-    ],
+    additionalImages: [],
     ageGroup: "kids",
   },
   {
@@ -1716,9 +1633,7 @@ const additionalProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 8,
-    additionalImages: [
-      "/img/prod/academy-grade-4-belt-yellow-side.webp"
-    ],
+    additionalImages: [],
     ageGroup: "kids",
   },
   {
@@ -1747,9 +1662,7 @@ const additionalProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 6,
-    additionalImages: [
-      "/img/prod/cannondale-kids-trail-side.webp"
-    ],
+    additionalImages: [],
     ageGroup: "kids",
   },
   {
@@ -1781,9 +1694,7 @@ const additionalProducts: Product[] = [
     availability: "in_stock",
     condition: "new",
     stockQuantity: 15,
-    additionalImages: [
-      "/img/prod/puky-cyke-24-8-side.webp"
-    ],
+    additionalImages: [],
     ageGroup: "kids",
   },
 ];

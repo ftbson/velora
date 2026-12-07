@@ -6,14 +6,26 @@ const baseUrl = c.siteUrl.replace(/\/$/, "");
 
 export async function GET() {
   const robots = `# robots.txt for ${c.brandName}
-# Generated automatically
+# Generated automatically - ${new Date().toISOString().split("T")[0]}
 
+# Allow all bots to crawl public content
 User-agent: *
+Allow: /
+
+# Explicitly allow Googlebot and Googlebot-Image full access
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
 Allow: /
 
 # Disallow private/admin areas only
 Disallow: /admin/
-Disallow: /api/
+Disallow: /api/auth/
+Disallow: /api/admin/
+Disallow: /api/account/
+Disallow: /api/checkout/
+Disallow: /api/orders/
 Disallow: /konto/
 Disallow: /warenkorb
 Disallow: /wunschliste
@@ -25,6 +37,7 @@ Disallow: /kasse/
 Allow: /produkt/
 Allow: /kategorie/
 Allow: /produkte
+Allow: /img/
 
 # Sitemap
 Sitemap: ${baseUrl}/sitemap.xml

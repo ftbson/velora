@@ -3,25 +3,69 @@ import { db } from "@/lib/db";
 import { products } from "@/lib/schema";
 import { eq } from "drizzle-orm";
 import { companyConfig } from "@/config/company";
+import { productsData } from "@/data/products";
 
 const c = companyConfig;
 
 function escapeXml(unsafe: string): string {
   return unsafe
-    .replace(/&/g, '&')
-    .replace(/</g, '<')
-    .replace(/>/g, '>')
-    .replace(/"/g, '"')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
     .replace(/'/g, '&apos;');
+}
+
+interface FeedProduct {
+  id: string;
+  title: string;
+  description: string;
+  brand: string;
+  category: string;
+  price: number;
+  compareAtPrice?: number;
+  priceVerified?: boolean;
+  image: string;
+  additionalImages?: string[];
+  availability?: string;
+  condition?: string;
+  gtin?: string;
+  mpn?: string;
+  googleProductCategory?: string;
+  productType?: string;
+  color?: string;
+  size?: string;
+  gender?: string;
+  ageGroup?: string;
+  isDraft?: boolean;
+}
+
+async function getProductsFromDb(): Promise<FeedProduct[]> {
+  try {
+    const allProducts = await db
+      .select()
+      .from(products)
+      .where(eq(products.isDraft, false))
+      .all();
+    return allProducts as FeedProduct[];
+  } catch (error) {
+    console.warn("[Google Merchant Feed] Database unavailable, using local data fallback:", error);
+    return [];
+  }
+}
+
+function getProductsFromLocal(): FeedProduct[] {
+  return productsData.filter((p) => !p.isDraft) as FeedProduct[];
 }
 
 async function generateFeed(): Promise<string> {
   const baseUrl = c.siteUrl?.replace(/\/$/, "") || "https://www.veloras.ch";
-  const allProducts = await db
-    .select()
-    .from(products)
-    .where(eq(products.isDraft, false))
-    .all();
+
+  // Try database first, fallback to local data
+  let allProducts = await getProductsFromDb();
+  if (allProducts.length === 0) {
+    allProducts = getProductsFromLocal();
+  }
 
   const excludedProducts: string[] = [];
   const validProducts = allProducts.filter((p) => {
@@ -45,12 +89,18 @@ async function generateFeed(): Promise<string> {
       excludedProducts.push(`${p.id} (${p.title}) - missing google_product_category/product_type`);
       return false;
     }
+    if (!p.image) {
+      excludedProducts.push(`${p.id} (${p.title}) - missing image`);
+      return false;
+    }
     return true;
   });
 
   if (excludedProducts.length > 0) {
     console.warn("[Google Merchant Feed] Excluded products:", excludedProducts);
   }
+
+  console.log(`[Google Merchant Feed] Generated feed with ${validProducts.length} products`);
 
   const xmlHeader = `<?xml version="1.0" encoding="UTF-8"?>`;
   const rssOpen = `<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">`;
@@ -69,8 +119,11 @@ async function generateFeed(): Promise<string> {
       ? product.additionalImages.map((img) => `${baseUrl}${img}`)
       : [];
 
+    // Current price
     const price = product.price.toFixed(2);
-    const salePrice = product.priceVerified && product.compareAtPrice
+
+    // Sale price (compareAtPrice only if priceVerified is true and it's higher than current price)
+    const salePrice = product.priceVerified && product.compareAtPrice && product.compareAtPrice > product.price
       ? product.compareAtPrice.toFixed(2)
       : null;
 
@@ -78,7 +131,7 @@ async function generateFeed(): Promise<string> {
       in_stock: "in stock",
       out_of_stock: "out of stock",
       preorder: "preorder",
-      backorder: "backorder",
+      limited: "limited_availability",
     };
     const availability = availabilityMap[product.availability ?? "in_stock"] || "in stock";
 
@@ -89,7 +142,7 @@ async function generateFeed(): Promise<string> {
     };
     const condition = conditionMap[product.condition ?? "new"] || "new";
 
-    const identifierExists = product.gtin || product.mpn ? "true" : "false";
+    const identifierExists = (product.gtin || product.mpn) ? "true" : "false";
 
     let item = `
       <item>
@@ -136,6 +189,7 @@ async function generateFeed(): Promise<string> {
       item += `\n        <g:product_type>${escapeXml(product.productType)}</g:product_type>`;
     }
 
+    // Shipping for CH and LI - free
     item += `
         <g:shipping>
           <g:country>CH</g:country>
@@ -149,16 +203,18 @@ async function generateFeed(): Promise<string> {
         </g:shipping>
     `;
 
-    if (product.color) {
+    // Apparel/clothing specific attributes - only for relevant categories
+    const isApparel = product.category === "Kleidung" || product.category === "kinder" || product.category === "VETEMENTS" || product.category === "ENFANTS";
+    if (product.color && isApparel) {
       item += `\n        <g:color>${escapeXml(product.color)}</g:color>`;
     }
-    if (product.size) {
+    if (product.size && isApparel) {
       item += `\n        <g:size>${escapeXml(product.size)}</g:size>`;
     }
-    if (product.gender) {
+    if (product.gender && isApparel) {
       item += `\n        <g:gender>${escapeXml(product.gender)}</g:gender>`;
     }
-    if (product.ageGroup) {
+    if (product.ageGroup && isApparel) {
       item += `\n        <g:age_group>${escapeXml(product.ageGroup)}</g:age_group>`;
     }
 
